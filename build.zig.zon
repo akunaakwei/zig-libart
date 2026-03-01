@@ -1,0 +1,17 @@
+.{
+    .name = .libart,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{
+        .libart = .{
+            .url = "https://github.com/armon/libart/archive/301046804af165269e37da6725f5a4aec9ecc881.tar.gz",
+            .hash = "N-V-__8AAF44jQD5WPwFnvi-Cn3szFf7_IIUAtuQZBctwV_B",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+    },
+    .fingerprint = 0xc88d4b702f3a2d2c,
+}

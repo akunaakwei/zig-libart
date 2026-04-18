@@ -1,7 +1,7 @@
 .{
     .name = .libart,
     .version = "0.0.1",
-    .minimum_zig_version = "0.15.2",
+    .minimum_zig_version = "0.16.0",
     .dependencies = .{
         .libart = .{
             .url = "https://github.com/armon/libart/archive/301046804af165269e37da6725f5a4aec9ecc881.tar.gz",

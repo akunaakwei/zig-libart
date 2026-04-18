@@ -17,8 +17,8 @@ pub fn build(b: *std.Build) void {
         }),
         .linkage = linkage,
     });
-    lib.addIncludePath(libart_dep.path("src"));
-    lib.addCSourceFile(.{ .file = libart_dep.path("src/art.c") });
+    lib.root_module.addIncludePath(libart_dep.path("src"));
+    lib.root_module.addCSourceFile(.{ .file = libart_dep.path("src/art.c") });
     lib.installHeader(libart_dep.path("src/art.h"), "art.h");
 
     b.installArtifact(lib);
